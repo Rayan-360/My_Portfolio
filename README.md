@@ -1,8 +1,30 @@
-# React + Vite
+# Rayan Shaik, portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A personal portfolio set in a scroll-driven ink-wash painting. Plain HTML, CSS and JavaScript with WebGL2. No libraries and no build step.
 
-Currently, two official plugins are available:
+## Run it
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+```
+python -m http.server 4173 --directory public
+```
+
+Then open http://localhost:4173.
+
+## How it is built
+
+| File | What it does |
+|---|---|
+| `public/index.html` | All the content. It stays readable without WebGL or JavaScript. |
+| `public/world.js` | Scenes, scrolling, navigation and the frame loop |
+| `public/shaders.js` | GLSL for the paper, ink washes, grass, leaves and transitions |
+| `public/paint.js` | Brush-stroke pictures drawn once at load: trees, traveller, gate |
+| `public/wetink.js` | The wet ink simulation behind the painting in Skills |
+| `public/loader.js`, `public/cursor.js` | The ink ring loader and the brush cursor |
+
+Animations are reduced for visitors who ask for that in their system settings.
+
+## Deploy
+
+`vercel.json` serves the `public` folder as a static site.
+
+The typeface is Yuji Syuku, used under the SIL Open Font License (`public/YujiSyuku-OFL.txt`).

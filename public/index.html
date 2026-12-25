@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Rayan Shaik, Full Stack Developer</title>
+<meta name="description" content="Rayan Shaik is a final-year Computer Science student and full stack developer working with React, Next.js, Node.js and REST APIs.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://rayan-portfolio-two.vercel.app/">
+<meta name="theme-color" content="#e2e2dd">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rayan-portfolio-two.vercel.app/">
+<meta property="og:title" content="Rayan Shaik, Full Stack Developer">
+<meta property="og:description" content="Final-year Computer Science student and full stack developer working with React, Next.js, Node.js and REST APIs.">
+<meta property="og:image" content="https://rayan-portfolio-two.vercel.app/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Rayan Shaik, full stack developer, over an ink painting of a traveller before mountains">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="YujiSyuku.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('loading')</script>
+</head>
+<body>
+<div class="loader" aria-hidden="true"><canvas width="360" height="360"></canvas></div>
+<canvas id="ink" aria-hidden="true"></canvas>
+<nav aria-label="Sections">
+  <a class="name" href="#home" data-to="home">Rayan Shaik</a>
+  <a href="#about" data-to="about">About</a>
+  <a href="#skills" data-to="skills">Skills</a>
+  <a href="#experience" data-to="experience">Experience</a>
+  <a href="#projects" data-to="projects">Projects</a>
+  <a href="#contact" data-to="contact">Contact</a>
+</nav>
+<main>
+<div id="journey">
+  <span class="mark" data-id="home"></span>
+  <span class="mark" data-id="about"></span>
+  <span class="mark" data-id="skills"></span>
+  <div class="stage">
+    <section class="words one" id="home">
+      <h1>Rayan Shaik</h1>
+      <p>Full stack developer and final-year Computer Science student.</p>
+      <div class="acts">
+        <button type="button" data-to="projects">View projects</button>
+        <button type="button" class="quiet" data-to="contact">Contact me</button>
+      </div>
+    </section>
+    <section class="words two" id="about">
+      <h2>About</h2>
+      <p>I am a full stack developer intern at Nexoraa, Hyderabad, and a final-year B.Tech student in Computer Science at Keshav Memorial Institute of Technology.</p>
+      <p>I work with React, Next.js and the MERN stack, with hands-on experience in REST API development, backend integration and microservices architecture. What motivates me most is seeing people use the software I build.</p>
+      <p class="small">B.Tech in Computer Science, 2023 to 2027. CGPA 8.7 out of 10. Over 600 LeetCode problems solved.</p>
+    </section>
+    <section class="words three" id="skills">
+      <h2>Skills</h2>
+      <dl>
+        <div><dt>Languages</dt><dd>Java, C++, Python, JavaScript, SQL</dd></div>
+        <div><dt>Frontend</dt><dd>React, Next.js, Tailwind CSS</dd></div>
+        <div><dt>Backend</dt><dd>Node.js, Express, REST APIs, Supabase, JWT</dd></div>
+        <div><dt>Databases</dt><dd>PostgreSQL, MySQL, MongoDB, Redis</dd></div>
+        <div><dt>Infrastructure</dt><dd>AWS, Docker, Git, Kong, Istio</dd></div>
+      </dl>
+      <details>
+        <summary>This page takes ink. How it works</summary>
+        <p class="small">Drag on the paper to paint. Every stroke leaves pigment and water. Your graphics card spreads the pigment wherever the paper is still wet, and it stops when the water dries. A gust loosens the ink again and drags it along.</p>
+      </details>
+    </section>
+    <div class="tools" role="group" aria-label="Painting tools">
+      <button type="button" id="hold" aria-pressed="false">Pick up the brush</button>
+      <button type="button" id="bamboo">Paint bamboo</button>
+      <button type="button" id="blow">Blow the ink</button>
+      <button type="button" id="red" aria-pressed="false">Red ink</button>
+      <button type="button" id="clear">Fresh paper</button>
+    </div>
+  </div>
+</div>
+
+<section class="reading experience" id="experience">
+  <h2>Experience</h2>
+  <div class="sheet narrow">
+    <article class="job">
+      <h3>Full Stack Developer Intern, Nexoraa</h3>
+      <p class="when">Hyderabad, May 2026 to present</p>
+      <ul>
+        <li>Built a Backend-for-Frontend (BFF) integration layer connecting a core platform service to the web studio frontend, shaping backend responses for client use.</li>
+        <li>Implemented persistence schemas and defined REST API request and response contracts from Low-Level Design specifications.</li>
+        <li>Developed production UI features in React and Next.js, integrated with backend services through the BFF and REST APIs.</li>
+        <li>Evaluated Kong API Gateway and Istio Service Mesh for the microservices architecture, configured Kong in a local environment and prepared the High-Level Design documentation.</li>
+      </ul>
+    </article>
+    <article class="job">
+      <h3>Freelance Web Developer, Upwork</h3>
+      <p class="when">Remote, March 2025 to May 2025</p>
+      <ul>
+        <li>Built a data integration pipeline from the Google Sheets API into a dynamic table, with caching that reduced API calls and improved load performance.</li>
+        <li>Developed a responsive, multi-page frontend for a corporate client, improving navigation and cross-device compatibility.</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<section class="reading projects" id="projects">
+  <h2>Projects</h2>
+  <div class="sheet">
+    <article class="row lead">
+      <div>
+        <h3>TabuLens</h3>
+        <p class="when">Invoice validation platform, 2026. Working demo, in active development.</p>
+      </div>
+      <div>
+        <p>Reading a table from an invoice is largely a solved problem. Knowing whether the extracted figures can be trusted is not. TabuLens adds that missing layer of verification.</p>
+        <ul>
+          <li>Extracts invoice images into structured JSON using a vision model served through Groq.</li>
+          <li>Validates every figure with a deterministic Python reasoner instead of relying on the model to check its own output.</li>
+          <li>Reports the root cause of an error, so one wrong line is not repeated as a wrong subtotal and total.</li>
+        </ul>
+        <p class="stack">Next.js, TypeScript, FastAPI, Python, Groq API</p>
+        <a href="https://github.com/Rayan-360/TabuLens">TabuLens source code</a>
+      </div>
+    </article>
+    <article class="row">
+      <div>
+        <h3>SafeStreet</h3>
+        <p class="when">Road damage detection and reporting. College team project, 2025.</p>
+      </div>
+      <div>
+        <ul>
+          <li>Fine-tuned Vision Transformer (ViT) and YOLO models for road-damage classification and severity estimation.</li>
+          <li>Developed the application and integrated its frontend, backend and detection models.</li>
+          <li>Built a React Native mobile app for reporting damage and a web dashboard for viewing and managing reports.</li>
+        </ul>
+        <p class="stack">React, React Native, Node.js, Express, MongoDB, Flask, PyTorch, YOLO, ViT</p>
+        <a href="https://github.com/Rayan-360/Safe-Street-Project">SafeStreet source code</a>
+      </div>
+    </article>
+    <article class="row">
+      <div>
+        <h3>LegalArgGen</h3>
+        <p class="when">Legal argument generation. College prototype, 2025.</p>
+      </div>
+      <div>
+        <ul>
+          <li>Built a multi-agent prototype that drafts three-part arguments for trade-secret disputes: plaintiff, defendant and rebuttal.</li>
+          <li>Worked on agent orchestration and a reflection loop that reviews each draft before it is returned.</li>
+          <li>Developed the Next.js interface with Supabase authentication and chat history stored in MongoDB.</li>
+        </ul>
+        <p class="stack">Next.js, Tailwind CSS, Supabase, MongoDB, Flask, Python, Groq API</p>
+        <a href="https://github.com/Rayan-360/LegalArgGen">LegalArgGen source code</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="closing">
+  <div id="contact">
+    <h2>Contact</h2>
+    <p>I am open to software engineering roles and freelance web development projects.</p>
+    <a class="mail" href="mailto:skrayan0017@gmail.com">skrayan0017@gmail.com</a>
+    <p class="links"><a href="https://github.com/Rayan-360">GitHub</a> <a href="https://www.linkedin.com/in/shaik-rayan/">LinkedIn</a></p>
+  </div>
+</section>
+</main>
+<script src="paint.js"></script>
+<script src="shaders.js"></script>
+<script src="wetink.js"></script>
+<script src="world.js"></script>
+<script src="loader.js"></script>
+<script src="cursor.js"></script>
+</body>
+</html>
