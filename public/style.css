@@ -14,10 +14,7 @@ a:hover{color:var(--maple)}
 button{border:0;border-radius:0;background:var(--ink);color:var(--moon);padding:13px 22px 14px;min-height:44px;transition:background .25s,transform .25s}
 button:hover{background:var(--maple);color:#fff}
 button:active{transform:translateX(5px)}
-button.quiet{background:var(--well);color:var(--ink)}
-button.quiet:hover{background:#cfcec6;color:var(--ink)}
 :focus-visible{outline:2px solid currentColor;outline-offset:4px}
-.acts{display:flex;flex-wrap:wrap;gap:10px}
 ul{margin:0;padding:0 0 0 1.1em}
 li{margin:0 0 10px;max-width:66ch}
 li::marker{color:var(--maple)}
@@ -35,7 +32,11 @@ nav a[aria-current=true]:not(.name){text-decoration:underline;text-decoration-co
 .words.two,.closing{background:var(--night);color:var(--moon)}
 .words p{margin:18px 0 0;font-size:clamp(1.12rem,1.55vw,1.4rem);line-height:1.42;max-width:44ch}
 .words p.small{font-size:1.05rem;max-width:52ch}
-.words .acts{margin-top:28px}
+.defs{position:absolute}
+.social{display:flex;gap:10px;margin:22px 0 0 -9px}
+.social a{display:grid;place-items:center;width:48px;height:48px;color:var(--ink);transition:color .25s,transform .25s}
+.social a:hover{color:var(--maple);transform:translateY(-3px)}
+.social svg{width:30px;height:30px;fill:currentColor;filter:url(#brushed)}
 dl{margin:22px 0 14px;display:grid;gap:7px;max-width:36em}
 dl div{display:grid;grid-template-columns:8.2em 1fr;gap:12px}
 dt{color:var(--soft)}dd{margin:0}
@@ -66,7 +67,7 @@ details p.small{margin:8px 0 0;padding:14px 16px 15px;background:var(--sheet);co
 .live .mark[data-id=skills]{top:calc(400vh*1.8)}
 .live .stage{position:sticky;z-index:1;top:0;height:100vh;height:100svh;overflow:hidden}
 .live .words{position:absolute;min-height:0;padding:0;left:var(--edge);right:var(--edge);top:14%;background:none;color:inherit;will-change:transform,opacity}
-.live .words button,.live details,.live .tools button{pointer-events:auto}
+.live .words button,.live .words a,.live details,.live .tools button{pointer-events:auto}
 .live .words.two,.live .words.three{opacity:0}
 .live .words[inert] *,.live .tools[inert] *{pointer-events:none}
 .live .words.two{color:var(--moon)}

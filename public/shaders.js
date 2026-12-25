@@ -88,7 +88,7 @@ void main(){
   vec3 c=paper;
   // Moon: bare paper, shown by painting the sky around it
   vec2 mp=night?vec2(-.02-uCam*.03,uS*mix(.80,.46,smoothstep(1.1,.6,uAspect))):vec2(uAspect*uS*.18-uCam*.04,uS*.80);
-  if(gate||dawn||(night&&uAspect<.8))mp.y=9.;
+  if(gate||dawn||uAspect<.8)mp.y=9.;
   float R=night?.05:.066,dm=length(w-mp)+(n2.g-.5)*.004;
   float sky=(night?.12:.05)+smoothstep(.36,.72,texture(uNoise,w*vec2(.28,.5)+vec2(-uWind*.006,.1)).r)*(night?.30:.27);
   sky=(sky*smoothstep(.42,.95,up)+exp(-max(dm-R,0.)*6.5)*(night?.0:.26))*smoothstep(R-.003,R+.005,dm);
